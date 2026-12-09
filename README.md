@@ -66,6 +66,8 @@ scalability</a>
 
 <a href=https://github.com/carlos-sierra/cscripts/blob/master/coe_xfr_sql_profile.sql>coe_xfr_sql_profile.sql (without SQLTXPLAIN)</a>
 
+<a href=https://github.com/tanelpoder/tpt-oracle/blob/master/ash/dash_wait_chains.sql>dash_wait_chains.sql</a>
+
 ### Blog Posts
 <a href=https://blogs.oracle.com/maa/the-high-availability-connection-string-explained>The High Availability Connection String Explained</a>
 
