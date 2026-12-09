@@ -111,4 +111,19 @@ scalability</a>
 
 <a href=https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/data-concurrency-and-consistency.html#GUID-02E89C3B-91C8-4ACD-A43B-55C1DC970D16>Locks and Indexed Foreign Keys</a>
 
+### MOS
+
+<a href="https://support.oracle.com/support/?anchorId=&kmContentId=555&page=sptemplate&sptemplate=km-article"> Oracle Database 19c and Oracle AI Database 26ai Important Recommended One-off Patches KB188772</a>
+<br>
+<a href="https://support.oracle.com/support/?anchorId=&documentId=KA888&page=sptemplate&sptemplate=km-article">Oracle Database Patch Information Tool KA888</a>
+<br>
+<a href="https://support.oracle.com/support/?anchorId=&kmContentId=1499&page=sptemplate&sptemplate=km-article">OERR: ORA-1499 table/Index Cross Reference Failure - see trace file KB860827</a>
+<br>
+<a href="https://support.oracle.com/support/?anchorId=&kmContentId=8102&page=sptemplate&sptemplate=km-article">OERR: ORA-8102 "index key not found, obj# %s, file %s, block %s (%s)" KB860829</a>
+<br>
+<a href="https://support.oracle.com/support/?anchorId=&kmContentId=1671515&page=sptemplate&sptemplate=km-article">SRDC - Data Collection for Index Corruption SRDC4185</a>
+
+
+
+
 
